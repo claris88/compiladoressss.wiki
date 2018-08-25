@@ -16,10 +16,8 @@ Ispunct comprueba si  el  carácter  es  imprimible  sin  ser  un  espacio  ni  
 Isspace comprueba si el carácter es uno de los de espacios en blanco. En las localizaciones "C"  y  "POSIX"  éstos son: espacio, salto de página ('\f'), salto de línea ('\n'),retorno de carro ('\r'), tabulador horizontal ('\t'), y tabulador vertical ('\v'). y le pasa el programa a analizar directamente al analizador léxico, esto pues el analizador sintáctico pide el siguiente token al lexer mediante la función yylex(). Si se da algún error en el reconocimiento de tokens, el analizador léxico se encargara de informar dicho error. El caso del que error sea de índole sintáctico será el parser el cual lo informe. Y finalmente si el programa es correcto será el programa principal el que despliegue el éxito de la revisión.
 
 DIAGRAMA DE FLUJO
+[diagrama de flujo] (https://imgur.com/a/RXJkN8M)
  
-
-
-
 DIAGRAMA T
 [diagrama t] (https://imgur.com/a/qI7Dree)
 
